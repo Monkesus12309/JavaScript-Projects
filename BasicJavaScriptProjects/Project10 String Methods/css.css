@@ -1,0 +1,10 @@
+button {
+    color: white;
+    background-color: rgb(253, 60, 92);
+}
+
+p {
+    font-size: 25px;
+    color: red;
+    text-decoration: underline;
+}
