@@ -1,3 +1,4 @@
+// Counter Assignment
 function count_to_ten() {
     var Digit = "";
     var X = 1;
@@ -8,17 +9,19 @@ function count_to_ten() {
     document.getElementById("counting_to_ten").innerHTML = Digit;
 }
 
+// Array Assignment
 var instruments = ["Guitar", "Drums", "Piano", "Bass", "Violin", "Trumpet", "Flute"];
 var newContent = "";
 var Y;
 function for_Loop() {
     for (Y = 0; Y < instruments.length; Y++) {
-        if (Y === 5) { break; }
+        if (Y === 5) { break; } // Break Assignment
     newContent += instruments[Y] + "<br>";
     }
     document.getElementById("list_of_instruments").innerHTML = newContent;
 }
 
+// Selective Array Assignment
 function array_Function() {
     var cat_activities = [];
     cat_activities[0] = "sleeping";
@@ -28,7 +31,7 @@ function array_Function() {
     document.getElementById("array").innerHTML = "In this picture, the cat is " + cat_activities[1] + ".";
 }
 
-
+// Constant Variable Assignment
 const ConstVariable = 5;
 function constant_function() {
     document.getElementById("constant").innerHTML = ConstVariable;
@@ -38,7 +41,7 @@ function changeConst() { // This Shouldnt work because constants dont change
     ConstVariable = 23;
 }
 
-
+// Let Assignment
 function letFunction() {
     var X = 42;
     console.log(X)
@@ -50,6 +53,7 @@ function letFunction() {
 
 }
 
+// Object Assignment
 let car = {
     make: "Dodge ",
     model: "Viper ",
